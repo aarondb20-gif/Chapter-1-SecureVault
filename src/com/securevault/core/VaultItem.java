@@ -18,6 +18,6 @@ public class VaultItem {
     }
     @Override
     public String toString(){
-        return "Item: [Name], Value: $[Value]";
+        return "Item: " + itemName + ", Value: " + itemValue;
     }
 }
