@@ -1,21 +1,31 @@
 package com.securevault.core;
 
 public class VaultItem {
-    private String itemName;
-    private double itemValue;
+    protected String itemName;
+    protected double itemValue;
+    protected InvalidItemValueException valueException;
 
-    public VaultItem(String name, double value){
-        itemName = name;
-        itemValue = value;
+    public VaultItem(String itemName, double itemValue, InvalidItemValueException valueException){
+        this.itemName = itemName;
+        this.itemValue = itemValue;
+        this.valueException = valueException;
 
     }
+
+
     public String getName(){
-        return this.itemName;
+
+        return itemName;
     }
-    public double getValue(){
-        return this.itemValue;
+    public double getValue() throws InvalidItemValueException{
+        if (itemValue < 0) {
+            throw new InvalidItemValueException();
+        }else {
+            return itemValue;
+        }
 
     }
+
     @Override
     public String toString(){
         return "Item: " + itemName + ", Value: " + itemValue;

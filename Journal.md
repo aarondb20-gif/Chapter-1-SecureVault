@@ -8,4 +8,8 @@ without accessing them directly.
 
 Phase 2
 I set the super class attributes using the keyword super in the constructor, and using super
-in the toString method. I also could have used super.name and super.value.
+in the toString method. You can use the setter method or direct assignment method.
+
+Phase 3
+It affects the subclass by returning an exception method to let me know it is an invalid value. It is a good way to handle 
+things, because it doesn't make sense for any item to have a negative dollar amount.
