@@ -11,13 +11,11 @@ public class FragileItem extends VaultItem {
 
     public FragileItem(String itemName, double itemValue, InvalidItemValueException valueException, boolean isWrapped) {
         super(itemName, itemValue, valueException);
-
-
         this.isWrapped = isWrapped;
     }
 
     @Override
     public String toString(){
-        return super.itemName + super.itemValue + isWrapped;
+        return super.itemName + itemValue + isWrapped;
     }
 }

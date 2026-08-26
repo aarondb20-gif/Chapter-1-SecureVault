@@ -5,6 +5,7 @@ public class VaultItem {
     protected double itemValue;
     protected InvalidItemValueException valueException;
 
+
     public VaultItem(String itemName, double itemValue, InvalidItemValueException valueException){
         this.itemName = itemName;
         this.itemValue = itemValue;

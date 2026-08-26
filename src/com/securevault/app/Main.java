@@ -2,6 +2,8 @@ package com.securevault.app;
 
 import com.securevault.core.InvalidItemValueException;
 import com.securevault.core.VaultItem;
+import com.securevault.core.VaultManager;
+import com.securevault.specialty.FragileItem;
 
 public class Main {
     public static void main(String[] args) {
@@ -23,5 +25,27 @@ public class Main {
         } catch (InvalidItemValueException e) {
             System.out.println("Invalid item value exception: " + e.getMessage());
         }
+        VaultItem[] items = {
+                new VaultItem("wallet",20.0, new InvalidItemValueException()),
+                new FragileItem("glass", 10.0, new InvalidItemValueException(), true),
+                new VaultItem("ring",100.0, new InvalidItemValueException()),
+
+
+        };
+        
+        VaultManager sort = new VaultManager(3);
+        
+         for (VaultItem item : items) {
+             sort.selectionSort(VaultItem[]);
+            
+        }
+        );
+        
+
     }
+
+
+
+
+
 }
